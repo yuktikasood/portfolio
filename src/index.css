@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+
+/* base hero background + soft circles */
+.hero-bg {
+  position: relative;
+  background: #fff0f6;
+  overflow: hidden;
+}
+
+/* simple dot style (size set inline in JSX) */
+.dot {
+  position: absolute;
+  border-radius: 9999px;
+  background: rgba(255,255,255,0.85);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+}
